@@ -26,7 +26,7 @@ Imports:
     rlang,
     stringdist,
     stringi,
-    taxadb (>= 0.2.1),
+    taxadb (>= 0.2.2),
     tibble,
     tidyr (>= 1.0.0)
 Suggests:
