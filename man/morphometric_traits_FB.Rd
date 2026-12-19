@@ -77,7 +77,7 @@ Please run \code{names(rfishbase::morphometrics())} to see all variable names in
 the table.
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 # List of taxa identified to species, genus or family level
 species <- c("Caesio cuning", "Acanthurus sp.", "Chaetodontidae spp.")
 ranks <- c("species", "genus", "family")

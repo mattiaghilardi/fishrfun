@@ -27,7 +27,7 @@ relationship (\eqn{W = a * L^b}) as estimated by
 It works with taxa identified at different taxonomic ranks.
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 # Length-weight parameters of fishes identified to species, genus or family level
 species <- c("Dentex dentex", "Labrus sp.", "Scombridae spp.")
 ranks <- c("species", "genus", "family")

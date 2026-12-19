@@ -29,7 +29,7 @@ phylogenetic and traits information, an update of the model in
 It works with taxa identified at different taxonomic ranks.
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 # Nutrients concentrations of fishes identified to species, genus or family level
 species <- c("Scarus ghobban", "Caranx sp.", "Lutjanidae spp.")
 ranks <- c("species", "genus", "family")

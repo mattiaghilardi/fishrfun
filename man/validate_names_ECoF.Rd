@@ -27,7 +27,7 @@ valid species match a single name
 Validate species names in the Eschmeyer's Catalog of Fishes
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 validate_names_ECoF("Ostracion cubicus")
 \dontshow{\}) # examplesIf}
 }

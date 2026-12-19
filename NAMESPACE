@@ -19,74 +19,88 @@ export(trophic_level_FB)
 export(validate_names_ECoF)
 importFrom(RCurl,getURLContent)
 importFrom(ape,as.phylo)
-importFrom(cli,cli_abort)
-importFrom(cli,cli_alert_danger)
-importFrom(cli,cli_alert_info)
-importFrom(cli,cli_inform)
-importFrom(cli,cli_text)
+importFrom(cli,
+  cli_abort,
+  cli_alert_danger,
+  cli_alert_info,
+  cli_inform,
+  cli_text
+)
 importFrom(curl,has_internet)
-importFrom(dplyr,across)
-importFrom(dplyr,all_of)
-importFrom(dplyr,any_of)
-importFrom(dplyr,bind_cols)
-importFrom(dplyr,bind_rows)
-importFrom(dplyr,case_when)
-importFrom(dplyr,collect)
-importFrom(dplyr,distinct)
-importFrom(dplyr,ends_with)
-importFrom(dplyr,everything)
-importFrom(dplyr,filter)
-importFrom(dplyr,group_by)
-importFrom(dplyr,left_join)
-importFrom(dplyr,mutate)
-importFrom(dplyr,n)
-importFrom(dplyr,pick)
-importFrom(dplyr,pull)
-importFrom(dplyr,rename)
-importFrom(dplyr,rename_with)
-importFrom(dplyr,rowwise)
-importFrom(dplyr,select)
-importFrom(dplyr,slice)
-importFrom(dplyr,starts_with)
-importFrom(dplyr,summarise)
-importFrom(dplyr,ungroup)
-importFrom(dplyr,where)
+importFrom(dplyr,
+  across,
+  all_of,
+  any_of,
+  bind_cols,
+  bind_rows,
+  case_when,
+  collect,
+  distinct,
+  ends_with,
+  everything,
+  filter,
+  group_by,
+  left_join,
+  mutate,
+  n,
+  pick,
+  pull,
+  rename,
+  rename_with,
+  rowwise,
+  select,
+  slice,
+  starts_with,
+  summarise,
+  ungroup,
+  where
+)
 importFrom(fishtree,fishtree_taxonomy)
-importFrom(magrittr,`%>%`)
+importFrom(magrittr,"%>%")
 importFrom(memoise,memoise)
-importFrom(purrr,map)
-importFrom(purrr,map2)
-importFrom(purrr,reduce)
-importFrom(rfishbase,available_releases)
-importFrom(rfishbase,ecology)
-importFrom(rfishbase,estimate)
-importFrom(rfishbase,load_taxa)
-importFrom(rfishbase,morphometrics)
-importFrom(rlang,.data)
-importFrom(rlang,`!!!`)
-importFrom(rlang,`:=`)
-importFrom(rlang,arg_match)
-importFrom(rlang,caller_arg)
-importFrom(rlang,caller_env)
-importFrom(rlang,is_character)
-importFrom(rlang,is_double)
-importFrom(rlang,is_function)
-importFrom(rlang,is_list)
-importFrom(rlang,is_logical)
-importFrom(rlang,is_null)
-importFrom(rlang,is_string)
-importFrom(rlang,quos)
-importFrom(rlang,set_names)
+importFrom(purrr,
+  map,
+  map2,
+  reduce
+)
+importFrom(rfishbase,
+  available_releases,
+  ecology,
+  estimate,
+  load_taxa,
+  morphometrics
+)
+importFrom(rlang,
+  "!!!",
+  ":=",
+  .data,
+  arg_match,
+  caller_arg,
+  caller_env,
+  is_character,
+  is_double,
+  is_function,
+  is_list,
+  is_logical,
+  is_null,
+  is_string,
+  quos,
+  set_names
+)
 importFrom(stats,sd)
 importFrom(stringdist,amatch)
-importFrom(stringi,stri_extract_all_regex)
-importFrom(stringi,stri_split)
-importFrom(stringi,stri_sub)
-importFrom(stringi,stri_trans_totitle)
+importFrom(stringi,
+  stri_extract_all_regex,
+  stri_split,
+  stri_sub,
+  stri_trans_totitle
+)
 importFrom(taxadb,clean_names)
 importFrom(tibble,column_to_rownames)
-importFrom(tidyr,pivot_longer)
-importFrom(tidyr,pivot_wider)
-importFrom(tidyr,replace_na)
-importFrom(tidyr,separate)
+importFrom(tidyr,
+  pivot_longer,
+  pivot_wider,
+  replace_na,
+  separate
+)
 importFrom(utils,globalVariables)

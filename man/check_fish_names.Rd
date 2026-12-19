@@ -33,7 +33,7 @@ If \code{rank = "Species"}, the data frame also includes valid names returned by
 Check fish scientific names
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 # Correct names in FishBase
 check_fish_names(c("Boops boops", "Sparus aurata"))
 # Misspelled family name and suggested name

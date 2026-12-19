@@ -64,7 +64,7 @@ averaged across the \emph{N} species with available data belonging to the rank a
 }
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 # List of taxa identified to species, genus or family level
 species <- c("Acanthurus achilles", "Lethrinus sp.", "Carangidae spp.")
 ranks <- c("species", "genus", "family")

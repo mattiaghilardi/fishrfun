@@ -32,7 +32,7 @@ following two elements:
 Check scientific names and sampled species in the Fish Tree of Life
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 # Correct names with genetic data
 check_fish_names_FTOL(c("Balistapus undulatus", "Plectropomus leopardus"),
                       sampled = TRUE)

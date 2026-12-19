@@ -20,7 +20,7 @@ A tibble
 Load fish taxonomy
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 load_fish_taxonomy()
 load_fish_taxonomy("ECoF")
 \dontshow{\}) # examplesIf}

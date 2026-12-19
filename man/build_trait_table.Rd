@@ -32,7 +32,7 @@ A data frame
 A wrapper function to build a table with multiple traits extracted from FishBase
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 # List of functions for the traits of interest
 fns <- list(aspect_ratio_FB, max_length_FB, trophic_level_FB)
 # Pass an additional argument to `max_length_FB` and `trophic_level_FB`

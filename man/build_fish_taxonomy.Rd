@@ -41,7 +41,7 @@ A data frame including the supplied names, ranks and taxonomy
 Build taxonomy for a list of fish taxa identified at different taxonomic ranks
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 species <- c("Dentex dentex", "Mullus sp.", "Balistidae spp.",
              "Carangiformes spp.", "Elasmobranchii spp.")
 # Declaring level of identification

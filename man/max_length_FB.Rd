@@ -31,7 +31,7 @@ taxonomic ranks. In this case it returns the maximum length among
 all the species belonging to the rank.
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 # List of taxa identified to species, genus or family level
 species <- c("Dentex dentex", "Labrus sp.", "Scombridae spp.")
 ranks <- c("species", "genus", "family")

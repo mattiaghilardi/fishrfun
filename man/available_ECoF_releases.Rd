@@ -13,7 +13,7 @@ A character vector
 Lists all available releases (year.month format).
 }
 \examples{
-\dontshow{if (interactive()) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
 available_ECoF_releases()
 \dontshow{\}) # examplesIf}
 }
