@@ -15,7 +15,9 @@ test_that("We can retrieve trophic level", {
 
   troph_food <- trophic_level_FB(df, type = "food items")
   expect_type(troph_food$trophic_level, "double")
-  expect_type(troph_food$trophic_level, "double")
+  expect_type(troph_food$trophic_level.se, "double")
   expect_type(troph_food$trophic_level.remark, "character")
 
+  troph_diet <- trophic_level_FB(df, type = "diet")
+  expect_type(troph_food$trophic_level.rank, "character")
 })
