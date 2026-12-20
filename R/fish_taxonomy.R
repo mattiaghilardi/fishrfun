@@ -29,8 +29,9 @@ load_fish_taxonomy <- function(db = c("FB", "ECoF"),
   if (db == "FB") {
     rfishbase::load_taxa(version = version, collect = TRUE) %>%
       suppressMessages() %>%
-      # remove SpecCode 0 and 1 which correspond to "Genus Species" and "Genus Sp"
-      dplyr::filter(!is.na(Class))
+      # remove SpecCode 0 and 1 which are not species
+      # first is Nile tilapia - SpecCode = 2
+      dplyr::filter(SpecCode > 1)
   } else if (db == "ECoF") {
     db <- load_ECoF_db(version)
     db$taxonomy %>%
