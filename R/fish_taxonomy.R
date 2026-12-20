@@ -27,10 +27,8 @@ load_fish_taxonomy <- function(db = c("FB", "ECoF"),
   version <- check_version(db, version)
 
   if (db == "FB") {
-    # added collect only for version<4 as apparently the argument didn't work
     rfishbase::load_taxa(version = version, collect = TRUE) %>%
       suppressMessages() %>%
-      dplyr::collect() %>%
       # remove SpecCode 0 and 1 which correspond to "Genus Species" and "Genus Sp"
       dplyr::filter(!is.na(Class))
   } else if (db == "ECoF") {
