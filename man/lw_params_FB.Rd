@@ -14,17 +14,36 @@ character vector of taxonomic names to be passed on to \code{\link[=build_fish_t
 Will default to the latest available; see \code{\link[rfishbase:available_releases]{rfishbase::available_releases()}}}
 }
 \value{
-A data frame with the provided name(s), means and standard deviations
-of \emph{a} and \emph{b}, and the method used. Further information about the applied
-method can be found in \href{https://doi.org/10.1111/jai.12299}{Froese et al. 2014}
-and \href{https://fishbase.se/fishonline/english/fol_fishbasegoesfishbayes.htm}{here}
-on FishBase.
+A data frame with the provided name(s), \emph{a} and \emph{b}, the standard
+deviations of log10(\emph{a}) and \emph{b}, and the method used.
 }
 \description{
 \code{lw_params_FB} extracts the \emph{a} and \emph{b} parameters of the length-weight
-relationship (\eqn{W = a * L^b}) as estimated by
+relationship (\eqn{W = a \times L^b}) as estimated by
 \href{https://doi.org/10.1111/jai.12299}{Froese et al. 2014}.
 It works with taxa identified at different taxonomic ranks.
+}
+\details{
+For taxa identified above species level, \emph{a} is the geometric mean and \emph{b}
+the arithmetic mean across all species in the group, with available
+estimates, assuming that each species is equally likely. Their standard
+deviations combine the uncertainty within species and the variation among
+species:
+
+\deqn{SD = \sqrt{\frac{1}{n} \sum_{i=1}^{n} SD_i^2 +
+\frac{1}{n} \sum_{i=1}^{n} (x_i - \bar{x})^2}}{
+SD = sqrt(mean(SD_i^2) + mean((x_i - mean(x))^2))}
+
+where \eqn{n} is the number of species in the group, \eqn{x_i} is the
+estimate of \eqn{log_{10}(a)}{log10(a)} or \eqn{b} for species \eqn{i},
+\eqn{SD_i} is its standard deviation, and \eqn{\bar{x}}{mean(x)} is the mean
+of \eqn{x_i} across species.
+
+Further information about the method used by FishBase to
+obtain the species-level estimates can be found in
+\href{https://doi.org/10.1111/jai.12299}{Froese et al. 2014} and
+\href{https://fishbase.se/fishonline/english/fol_fishbasegoesfishbayes.htm}{here}
+on FishBase.
 }
 \examples{
 \dontshow{if (interactive()) withAutoprint(\{ # examplesIf}
